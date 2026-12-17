@@ -1,0 +1,6 @@
+{
+  "name": "PaharpurEats",
+  "description": "Premium food discovery and delivery platform for Paharpur, KPK, Pakistan featuring Customer, Restaurant Partner, Delivery Rider, and Super Admin workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
